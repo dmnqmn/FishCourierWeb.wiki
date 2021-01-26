@@ -1,5 +1,5 @@
 # 主页
-* [主页]()
+* [主页](https://github.com/dmnqmn/FishCourierWeb/wiki/%E9%A6%96%E9%A1%B5%E6%8E%A5%E5%8F%A3)
 # 搜索
 * [搜索](https://github.com/dmnqmn/FishCourierWeb/wiki/%E6%90%9C%E7%B4%A2)
 # 团购相关接口
