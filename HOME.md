@@ -3,7 +3,7 @@
 # 搜索
 * [搜索](https://github.com/dmnqmn/FishCourierWeb/wiki/%E6%90%9C%E7%B4%A2)
 # 商家相关接口
-* [商家列表](https://github.com/dmnqmn/FishCourierWeb/wiki/%E5%9B%A2%E8%B4%AD%E5%88%97%E8%A1%A8)
+* [商家列表](https://github.com/dmnqmn/FishCourierWeb/wiki/%E5%95%86%E5%AE%B6%E5%88%97%E8%A1%A8)
 * [商家详情](https://github.com/dmnqmn/FishCourierWeb/wiki/%E5%9B%A2%E8%B4%AD%E8%AF%A6%E6%83%85)
 # 攻略相关接口
 * [攻略列表](https://github.com/dmnqmn/FishCourierWeb/wiki/%E6%94%BB%E7%95%A5%E5%88%97%E8%A1%A8)
